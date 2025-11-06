@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+*::-webkit-scrollbar {
+    display: none;
+}
+
+.form {
+    background-color: transparent;
+    backdrop-filter: blur(80px);
+    border: 1px solid white;
+}
